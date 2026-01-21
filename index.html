@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arushi Ojha | Stranger Codes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Courier+Prime:wght@400;700&family=Roboto+Mono:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="hawkins-mode">
+
+    <div class="dimension-switch-container">
+        <span class="switch-label">Rift Gate</span>
+        <label class="switch">
+            <input type="checkbox" id="dimension-toggle">
+            <span class="slider round"></span>
+        </label>
+    </div>
+
+    <header>
+        <h1 class="stranger-title">
+            <span class="outline">A</span>RUSHI
+            <br>
+            <span class="outline">O</span>JHA
+        </h1>
+        <p id="typing-text" class="terminal-text"></p> </header>
+
+    <nav>
+        <a href="#about">Origins</a>
+        <a href="#skills">Abilities</a>
+        <a href="#projects">Missions</a>
+        <a href="#contact">Radio</a>
+    </nav>
+
+    <main>
+        <section id="about" class="panel">
+            <h2>The Origins</h2>
+            <div class="content-wrapper">
+                <img src="images/profile.jpg" alt="Arushi Profile" class="polaroid">
+                <p>
+                    I am a student of Physics and Code at Jain University. 
+                    Like tuning a ham radio to the right frequency, I specialize in 
+                    <strong>Distributed Systems</strong> and <strong>Full Stack Development</strong>.
+                    I build bridges between the abstract and the production-ready.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="panel">
+            <h2>Abilities</h2>
+            <div class="skills-grid">
+                <div class="skill-card" onclick="playSynthSound()">Python</div>
+                <div class="skill-card">React</div>
+                <div class="skill-card">Docker</div>
+                <div class="skill-card">Kubernetes</div>
+                <div class="skill-card">AWS</div>
+                <div class="skill-card">C++</div>
+            </div>
+        </section>
+
+        <section id="projects" class="panel">
+            <h2>Top Secret Missions</h2>
+            <div id="project-container">
+                <div class="project-file">
+                    <h3>PROJECT: SIBYL</h3>
+                    <p class="status">STATUS: CLASSIFIED</p>
+                    <p>Recipe Discovery Platform. Tech: Python (FastAPI), Docker, GCP.</p>
+                </div>
+                <div class="project-file">
+                    <h3>PROJECT: SAR-A</h3>
+                    <p class="status">STATUS: ACTIVE</p>
+                    <p>Geospatial Intelligence (SAR). Tech: React, Node.js.</p>
+                </div>
+                <div class="project-file">
+                    <h3>PROJECT: SANKET</h3>
+                    <p class="status">STATUS: DEPLOYED</p>
+                    <p>Economic Intelligence Grid. Predicting inflation trends.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="panel">
+            <h2>Contact The Void</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label>Agent Name:</label>
+                    <input type="text" id="name" placeholder="Enter name...">
+                    <small class="error-msg" id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Frequency (Email):</label>
+                    <input type="text" id="email" placeholder="agent@hawkins.lab">
+                    <small class="error-msg" id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Transmission:</label>
+                    <textarea id="message" rows="4"></textarea>
+                    <small class="error-msg" id="message-error"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">SEND TRANSMISSION</button>
+                <p id="success-msg" class="success-hidden">Transmission Received.</p>
+            </form>
+        </section>
+    </main>
+
+    <div id="spores" class="spores-hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
